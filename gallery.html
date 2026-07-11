@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Gallery | Emerson University</title>
+</head>
+<body>
+
+    <!--ID for back to top navigation-->
+    <header id="top">
+        <h1>Emerson University Multan - Campus Gallery</h1>
+        <p><em>Explore our vibrant campus life, events, and facilities.</em></p>
+    </header>
+
+    <hr>
+
+    <!--Rel links-->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact & FAQ</a></li>
+        </ul>
+    </nav>
+
+    <hr>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- Gallery Overview (with List and Table -->
+        <section>
+            <h2>Gallery Overview</h2>
+            
+            <p>Welcome to our official media page. Here you will find:</p>
+            <ul>
+                <li>Campus Infrastructure Photos</li>
+                <li>Event Highlights & Videos</li>
+                <li>Official Welcome Audio Clips</li>
+            </ul>
+
+            <br>
+
+            <!-- Table for Media Statistics -->
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Media Category</th>
+                        <th>Total Files Available</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Photographs</td>
+                        <td>10+</td>
+                    </tr>
+                    <tr>
+                        <td>Videos</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Audio Tracks</td>
+                        <td>1</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+<!--Image Gallery -->
+        <section>
+            <h2>Campus Photos</h2>
+
+            <article>
+                <h3>Department of Emerging Technologies</h3>
+                <figure>
+                    <figcaption>The main hub for AI and other Computing students.</figcaption>
+                    <br>
+
+                    <img src="images/department1.jpg" alt="Department of Emerging Technologies" width="400">
+                </figure>
+            </article>
+            
+            <br>
+
+            <article>
+                <h3>Department of Computing</h3>
+                <picture>
+                    <source media="(min-width: 800px)" srcset="images/Department2.jpg">
+                    <img src="images/department2.jpg" alt="Department of Computing" width="400">
+                </picture>
+            </article>
+        </section>
+
+        <hr>
+
+        <!--Audio & Video Media -->
+        <section>
+            <h2>Event Media</h2>
+
+            <article>
+                <h3>AI Project Exhibition</h3>
+                <p>Watch our brilliant students present their Artificial Intelligence projects and systems to the HOD and respected professors during the exhibition.</p>
+                <video width="400" controls>
+                    <source src="videos/ai-project-event.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </article>
+
+            <br>
+
+            <article>
+                <h3>Welcome Message from our Vice Chancellor</h3>
+                <p>Listen to an official welcome message from Faculty.</p>
+                <audio controls>
+                    <source src="audio/welcome.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </article>
+        </section>
+
+        <hr>
+
+        <!--Location (with Iframe -->
+        <section>
+            <h2>Our Location</h2>
+            <p>Visit our campus to see these amazing sights in person!</p>
+            <iframe 
+                src="https://maps.google.com/maps?q=30.2218447,71.4778472&hl=en&z=17&output=embed" 
+                width="400" 
+                height="300" 
+                loading="lazy" 
+                title="Google Map Location of Emerson University Multan">
+            </iframe>
+        </section>
+
+        <hr>
+
+        <!-- Media Request Form-->
+        <section>
+            <h2>Request High-Resolution Media</h2>
+            <p>If you need high-quality versions of these media files for press or presentations, submit a request below.</p>
+            
+            <form action="/submit-request" method="POST">
+                <label for="emailInput">Your Email Address:</label>
+                <input type="email" id="emailInput" name="email" required placeholder="student@example.com">
+                <br><br>
+                
+                <label for="mediaType">Required Media:</label>
+                <select id="mediaType" name="mediaType">
+                    <option value="photos">Photos</option>
+                    <option value="videos">Videos</option>
+                </select>
+                <br><br>
+
+                <button type="submit">Submit Request</button>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <!--Back to Top -->
+        <p><a href="#top">⬆ Back to Top</a></p>
+        
+        <p>&copy; 2026 Emerson University. All rights reserved.</p>
+        
+        <!-- External Link with rel noopener -->
+        <p>Emerson University Multan's Official <a href="https://web.facebook.com/eum.edu.pk?_rdc=1&_rdr#" target="_blank" rel="noopener"> Facebook Page</a>.</p>
+    </footer>
+
+</body>
+</html>
